@@ -10,28 +10,6 @@ I connect data science, engineering and business problem-solving. My work spans 
 - **Data science:** preparing data, evaluating models and making assumptions and limitations explicit.
 - **Business engineering:** translating a practical problem into a maintainable workflow, from source data and APIs to the result people use.
 
-## Public repositories
-
-### [Subscription analytics engineering](https://github.com/GuidoBorrelli/subscription-analytics-engineering)
-
-An original analytics platform for a subscription business, built with Python, SQL, dbt and DuckDB.
-
-**Goal:** replay-safe ingestion, dimensional modelling, late-data corrections, explicit metric definitions and reproducible reporting. Automated tests check data quality, revenue reconciliation and agreement between incremental processing and a full refresh.
-
-**Explore:** [SQL models](https://github.com/GuidoBorrelli/subscription-analytics-engineering/tree/main/models) · [integration tests](https://github.com/GuidoBorrelli/subscription-analytics-engineering/blob/main/tests/test_pipeline.py) · [synthetic example report](https://github.com/GuidoBorrelli/subscription-analytics-engineering/blob/main/docs/example/monthly_metrics.csv) · [CI](https://github.com/GuidoBorrelli/subscription-analytics-engineering/actions)
-
-All data is synthetic.
-
-### [Graph algorithms and reproducible benchmarking](https://github.com/GuidoBorrelli/strongly-connected-components)
-
-Python implementations of Tarjan, Nuutila and Pearce algorithms for finding strongly connected components in directed graphs.
-
-**Goal:** modular algorithm design, graph loading, correctness checks against NetworkX, reproducible experiments and automated testing across Linux, macOS and Windows.
-
-**Explore:** [implementation](https://github.com/GuidoBorrelli/strongly-connected-components/tree/master/algorithms) · [tests](https://github.com/GuidoBorrelli/strongly-connected-components/tree/master/tests) · [CI](https://github.com/GuidoBorrelli/strongly-connected-components/actions)
-
-**Project stack:** Python, NetworkX, pandas, NumPy, unittest and GitHub Actions.
-
 ## Connect
 
 [LinkedIn](https://www.linkedin.com/in/guido93/)
