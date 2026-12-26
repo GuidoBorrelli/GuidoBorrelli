@@ -10,6 +10,4 @@ I connect data science, engineering and business problem-solving. My work spans 
 - **Data science:** preparing data, evaluating models and making assumptions and limitations explicit.
 - **Business engineering:** translating a practical problem into a maintainable workflow, from source data and APIs to the result people use.
 
-## Connect
-
-[LinkedIn](https://www.linkedin.com/in/guido93/)
+[LinkedIn](https://www.linkedin.com/in/guido93/) · [Email](mailto:1ldklrl7y@mozmail.com)
